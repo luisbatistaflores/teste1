@@ -24,22 +24,22 @@ Neste repositório e no meu perfil, registro minha evolução acadêmica e prát
 ### 🛠️ Tecnologias e Ferramentas (Em Aprendizado)
 
 **Gestão & Governança:**
-![Scrum](https://img.shields.io/badge/Scrum-000000?style=for-the-badge&logo=scrum&logoColor=white)
-![Kanban](https://img.shields.io/badge/Kanban-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![BPMN](https://img.shields.io/badge/BPMN-F47D20?style=for-the-badge&logo=camunda&logoColor=white)
+![Scrum](teste)
+![Kanban](teste)
+![BPMN](teste)
 
 **Dados & Ferramentas:**
-![Power BI](https://img.shields.io/badge/Power_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-107C41?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Power BI](s)
+![Excel](s)
+![Git](s)
+![GitHub](s)
 
 ---
 
 ### 📬 Vamos nos conectar?
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seu-perfil)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@exemplo.com)
+[![LinkedIn](teste)
+[![Email](teste)](tedste)
 
 ---
 ⚡ *“A tecnologia é apenas uma ferramenta. Em termos de obter as crianças a trabalhar juntas e motivá-las, o professor é o mais importante.”* — Bill Gates
