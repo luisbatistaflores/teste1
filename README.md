@@ -1,4 +1,4 @@
-# Olá, eu sou [Seu Nome] 👋
+# Olá, eu sou Luis Batista Flores Filho. 👋
 
 🎓 **Estudante de Gestão de Tecnologia da Informação**
 🎯 **Objetivo:** Desenvolver competências em governança de TI, gestão de projetos, análise de processos e apoio à transformação digital nas empresas.
